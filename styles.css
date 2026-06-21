@@ -1,0 +1,171 @@
+:root {
+    --primary-color: #0f3460;
+    --secondary-color: #e94560;
+    --bg-color: #f4f7f6;
+    --text-color: #333;
+    --white: #ffffff;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.text-center { text-align: center; }
+.hidden { display: none !important; }
+.active { display: block; }
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.navbar {
+    background-color: var(--primary-color);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+.navbar .logo { font-size: 24px; font-weight: bold; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover { color: var(--secondary-color); }
+.hero {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(15, 52, 96, 0.8), rgba(15, 52, 96, 0.8)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1920&q=80') center/cover;
+    color: var(--white);
+    padding: 20px;
+}
+.hero h1 { font-size: 3rem; margin-bottom: 10px; }
+.hero p { font-size: 1.2rem; margin-bottom: 20px; }
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+}
+.btn-primary:hover {
+    background-color: #d1304d;
+    transform: translateY(-2px);
+}
+.full-width { width: 100%; margin-top: 15px; }
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+.feature-card {
+    padding: 20px;
+    background: var(--bg-color);
+    border-radius: 8px;
+    border-left: 4px solid var(--secondary-color);
+    transition: transform 0.3s;
+}
+.feature-card:hover { transform: translateY(-5px); }
+.booking-form, .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+.form-group label { font-weight: bold; margin-bottom: 5px; color: var(--primary-color); }
+input[type="text"], input[type="email"], input[type="date"], select, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100%;
+}
+.flight-type { flex-direction: row; align-items: center; gap: 10px; }
+footer {
+    background: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+.ticket-format {
+    width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    border: 2px dashed var(--primary-color);
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    color: #000;
+}
+.ticket-header {
+    text-align: center;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+}
+.ticket-header h2 { color: var(--primary-color); margin: 0; }
+.ticket-body { font-size: 16px; line-height: 1.8; }
+.t-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+}
+.ticket-footer {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+@media (max-width: 768px) {
+    .nav-links { flex-direction: column; gap: 10px; display: none; }
+    .navbar:hover .nav-links { display: flex; } 
+    .form-row { flex-direction: column; gap: 15px; }
+}
+.form-row {
+    display: flex;
+    gap: 15px; 
+    margin-bottom: 15px;
+}
+.form-row .form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
